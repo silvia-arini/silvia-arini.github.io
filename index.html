@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silvia Arini | Senior Statistician</title>
+    <style>
+        /* Base Styles */
+        :root {
+            --primary-color: #1a4b84;
+            --secondary-color: #2b70c9;
+            --bg-color: #f0f4f8;
+            --text-main: #333333;
+            --text-light: #666666;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 50px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-radius: 12px;
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            padding-bottom: 30px;
+            border-bottom: 2px solid var(--bg-color);
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.8em;
+            margin: 0 0 10px 0;
+            letter-spacing: -0.5px;
+        }
+
+        .title {
+            color: var(--text-light);
+            font-size: 1.4em;
+            font-weight: 300;
+            margin: 0;
+        }
+
+        /* Typography & Headings */
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.6em;
+            border-bottom: 2px solid var(--secondary-color);
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.05em;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .skill-card {
+            background: #f8fafc;
+            padding: 20px;
+            border-left: 4px solid var(--secondary-color);
+            border-radius: 6px;
+            transition: transform 0.2s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .skill-card h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        /* Lists */
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            font-size: 1.05em;
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: var(--secondary-color);
+        }
+
+        /* Contact Section */
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .contact-link {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: color 0.2s ease;
+        }
+
+        .contact-link:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 2.2em;
+            }
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Silvia Arini</h1>
+            <p class="title">Senior Statistician | Statistics Indonesia (BPS)</p>
+        </header>
+
+        <section>
+            <h2>Professional Summary</h2>
+            <p>
+                Senior Statistician operating within the Methodology Directorate and the Directorate of National Accounts (DTSEN) at Statistics Indonesia (BPS). Dedicated to bridging the gap between traditional survey methodologies and modern computational techniques. Experienced in leveraging Big Data, Large Language Models (LLMs), and digital footprints to enhance economic measurement, modernize social statistics, and drive data-informed policy.
+            </p>
+        </section>
+
+        <section>
+            <h2>Core Competencies & Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Statistical Analysis</h3>
+                    <p>Econometric Modeling, Poverty Simulation & Measurement, Asset Ranking.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Programming & Software</h3>
+                    <p>Advanced Stata, Python (Pandas, NumPy).</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Data Integration</h3>
+                    <p>Google Places API, Merging Traditional Survey Data with Non-traditional Sources.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>AI & Machine Learning</h3>
+                    <p>Large Language Models (e.g., IndoBERT), Analyzing AI's economic implications.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Research & Current Initiatives</h2>
+            <ul>
+                <li><span class="highlight">AI & Economic Measurement:</span> Developing research on "Measuring the Implications of Artificial Intelligence on the Economy: Survey Data vs Digital Footprint."</li>
+                <li><span class="highlight">MeasureDev 2026:</span> Preparing submissions centered around the theme of "Open Science in the Age of AI."</li>
+                <li><span class="highlight">IAOS YSP 2026:</span> Crafting innovative research papers exploring trending themes in global statistics for the Young Statisticians Prize.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Academic & Professional Trajectory</h2>
+            <p>
+                Deeply invested in the future of survey methodology and social statistics. Currently pursuing doctoral-level academic advancement opportunities in the United Kingdom to further explore the intersection of Big Data and traditional statistical frameworks. Actively engaging with programs like the Australia Awards Scholarship (AAS) to expand leadership capabilities and drive technical innovation within the global statistical community.
+            </p>
+        </section>
+
+        <div class="contact-info">
+            <a href="mailto:your.email@example.com" class="contact-link">Email Me</a>
+            <a href="https://linkedin.com/in/yourprofile" target="_blank" class="contact-link">LinkedIn Profile</a>
+            <a href="https://github.com/yourusername" target="_blank" class="contact-link">GitHub Portfolio</a>
+        </div>
+    </div>
+
+</body>
+</html>
