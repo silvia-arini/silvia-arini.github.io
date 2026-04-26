@@ -4,24 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Silvia Arini | Senior Statistician</title>
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
     <style>
         :root {
-            --primary: #0369a1; /* Sky 700 */
-            --primary-light: #0ea5e9; /* Sky 500 */
-            --primary-bg: #f0f9ff; /* Sky 50 */
-            --secondary-bg: #e0f2fe; /* Sky 100 */
-            --text-dark: #0f172a; /* Slate 900 */
-            --text-muted: #475569; /* Slate 600 */
+            --primary: #0071bc; /* WB Dark Blue */
+            --primary-light: #38bdf8; /* Sky 400 */
+            --primary-dark: #002244; /* WB Navy */
+            --primary-bg: #f1f5f9; /* Slate 100 - less bright blue */
+            --secondary-bg: #e2e8f0; /* Slate 200 */
+            --text-dark: #002244; /* Heading Dark Blue */
+            --text-main: #334155; /* Slate 700 */
+            --text-muted: #64748b; /* Slate 500 */
             --white: #ffffff;
-            --glass-bg: rgba(255, 255, 255, 0.85);
-            --glass-border: rgba(255, 255, 255, 0.6);
+            --glass-bg: rgba(255, 255, 255, 0.95); /* Reduced transparency */
+            --glass-border: rgba(255, 255, 255, 0.7);
             --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
-            --shadow-md: 0 10px 15px -3px rgba(3, 105, 161, 0.1), 0 4px 6px -4px rgba(3, 105, 161, 0.05);
-            --shadow-lg: 0 20px 25px -5px rgba(3, 105, 161, 0.1), 0 8px 10px -6px rgba(3, 105, 161, 0.05);
+            --shadow-md: 0 10px 15px -3px rgba(2, 132, 199, 0.08), 0 4px 6px -4px rgba(2, 132, 199, 0.04);
+            --shadow-lg: 0 20px 25px -5px rgba(2, 132, 199, 0.1), 0 8px 10px -6px rgba(2, 132, 199, 0.04);
             --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --max-width: 1100px;
         }
 
         * {
@@ -30,329 +39,710 @@
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: 'Inter', sans-serif;
-            color: var(--text-dark);
-            background: linear-gradient(135deg, var(--primary-bg) 0%, var(--secondary-bg) 100%);
+            color: var(--text-main);
+            background-color: var(--primary-bg);
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(210, 20%, 96%, 1) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, hsla(220, 20%, 98%, 1) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, hsla(200, 30%, 94%, 1) 0px, transparent 50%),
+                radial-gradient(at 0% 100%, hsla(210, 20%, 96%, 1) 0px, transparent 50%);
+            background-attachment: fixed;
             min-height: 100vh;
-            line-height: 1.6;
-            padding: 2rem 1rem;
-            position: relative;
+            line-height: 1.7;
             overflow-x: hidden;
         }
 
-        /* Decorative background elements */
-        body::before, body::after {
-            content: '';
-            position: absolute;
-            width: 600px;
-            height: 600px;
-            border-radius: 50%;
-            background: linear-gradient(to right, #bae6fd, #7dd3fc);
-            filter: blur(80px);
-            opacity: 0.4;
-            z-index: -1;
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.2;
         }
 
-        body::before {
-            top: -200px;
-            left: -200px;
-        }
-
-        body::after {
-            bottom: -200px;
-            right: -200px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            position: relative;
-        }
-
-        .profile-card {
-            background: var(--glass-bg);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid var(--glass-border);
-            border-radius: 20px;
-            padding: 3rem;
-            box-shadow: var(--shadow-lg);
-            animation: fadeIn 0.8s ease-out;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 3rem;
-            position: relative;
-        }
-
-        .badge {
-            display: inline-block;
-            background: rgba(14, 165, 233, 0.1);
-            color: var(--primary-light);
-            padding: 0.5rem 1rem;
-            border-radius: 9999px;
-            font-size: 0.875rem;
-            font-weight: 600;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            margin-bottom: 1rem;
-        }
-
-        h1 {
-            font-size: 3rem;
-            font-weight: 700;
+        a {
             color: var(--primary);
-            margin-bottom: 0.5rem;
-            letter-spacing: -0.025em;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
-            -webkit-background-clip: text;
-            /* stylelint-disable-next-line property-no-vendor-prefix */
-            -webkit-text-fill-color: transparent;
+            text-decoration: none;
+            transition: var(--transition);
         }
 
-        .title {
-            font-size: 1.25rem;
-            color: var(--text-muted);
-            font-weight: 400;
+        a:hover {
+            color: var(--primary-dark);
+        }
+
+        /* Layout & Container */
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 2rem;
         }
 
         section {
-            margin-bottom: 3rem;
-            animation: fadeIn 0.8s ease-out backwards;
+            padding: 5rem 0;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         section:nth-child(2) { animation-delay: 0.1s; }
         section:nth-child(3) { animation-delay: 0.2s; }
         section:nth-child(4) { animation-delay: 0.3s; }
         section:nth-child(5) { animation-delay: 0.4s; }
+        section:nth-child(6) { animation-delay: 0.5s; }
 
-        h2 {
-            font-size: 1.5rem;
+        .section-header {
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            display: inline-block;
+            position: relative;
+            padding-bottom: 0.5rem;
             color: var(--text-dark);
-            margin-bottom: 1.5rem;
-            font-weight: 600;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary-light), var(--primary));
+            border-radius: 2px;
+        }
+
+        /* Glass Card Utility */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+
+        .glass-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-5px);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
             display: flex;
             align-items: center;
-        }
-
-        h2::after {
-            content: '';
-            flex: 1;
-            height: 1px;
-            background: linear-gradient(to right, var(--primary-light), transparent);
-            margin-left: 1rem;
-            opacity: 0.3;
-        }
-
-        p {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-            margin-bottom: 1rem;
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-        }
-
-        .skill-card {
-            background: var(--white);
-            padding: 1.5rem;
-            border-radius: 12px;
-            border: 1px solid rgba(14, 165, 233, 0.1);
-            box-shadow: var(--shadow-sm);
-            transition: var(--transition);
+            justify-content: center;
+            padding: 2rem 0;
             position: relative;
-            overflow: hidden;
         }
 
-        .skill-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 4px;
-            height: 100%;
-            background: var(--primary-light);
-            transform: scaleY(0);
-            transition: var(--transition);
-            transform-origin: bottom;
+        .hero-content {
+            text-align: center;
+            max-width: 800px;
+            padding: 4rem;
+            border-radius: var(--radius-lg);
         }
 
-        .skill-card:hover {
-            transform: translateY(-5px);
-            box-shadow: var(--shadow-md);
-        }
-
-        .skill-card:hover::before {
-            transform: scaleY(1);
-        }
-
-        .skill-card h3 {
+        .hero-badge {
+            display: inline-block;
+            background: rgba(2, 132, 199, 0.1);
             color: var(--primary);
+            padding: 0.5rem 1.5rem;
+            border-radius: 9999px;
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.875rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(2, 132, 199, 0.2);
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--text-dark) 0%, var(--primary-dark) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.03em;
+        }
+
+        .hero-subtitle {
+            font-size: 1.75rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            margin-bottom: 2rem;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .hero-desc {
             font-size: 1.125rem;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
+            margin-bottom: 3rem;
+            color: var(--text-main);
         }
 
-        .skill-card p {
-            margin: 0;
-            font-size: 0.95rem;
-        }
-
-        .initiative-list {
-            list-style: none;
-        }
-
-        .initiative-list li {
-            position: relative;
-            padding-left: 1.5rem;
-            margin-bottom: 1rem;
-            color: var(--text-muted);
-        }
-
-        .initiative-list li::before {
-            content: '→';
-            position: absolute;
-            left: 0;
-            color: var(--primary-light);
-            font-weight: bold;
-        }
-
-        .highlight {
-            font-weight: 600;
-            color: var(--primary);
-        }
-
-        .contact-info {
+        .social-links {
             display: flex;
             justify-content: center;
             gap: 1.5rem;
-            margin-top: 4rem;
-            padding-top: 2rem;
-            border-top: 1px solid rgba(14, 165, 233, 0.2);
             flex-wrap: wrap;
         }
 
-        .contact-link {
+        .social-link {
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
             padding: 0.75rem 1.5rem;
             background: var(--white);
-            color: var(--primary);
+            color: var(--primary-dark);
             text-decoration: none;
             font-weight: 500;
             border-radius: 9999px;
             box-shadow: var(--shadow-sm);
             transition: var(--transition);
-            border: 1px solid rgba(14, 165, 233, 0.1);
+            border: 1px solid rgba(2, 132, 199, 0.1);
+            font-family: 'Outfit', sans-serif;
         }
 
-        .contact-link:hover {
+        .social-link:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Skills Tags Section */
+        .skills-container {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+        }
+        
+        .skill-category {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(2, 132, 199, 0.05);
+            transition: var(--transition);
+        }
+        
+        .skill-category:hover {
+            box-shadow: var(--shadow-md);
+        }
+
+        .skill-category h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-dark);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .tags-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .tag {
+            background: #e0f2fe; /* Light Blue */
+            color: var(--primary-dark);
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: var(--transition);
+            border: 1px solid rgba(2, 132, 199, 0.1);
+            cursor: default;
+        }
+
+        .tag:hover {
             background: var(--primary);
             color: var(--white);
             transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgba(2, 132, 199, 0.2);
+        }
+
+        /* Experience Timeline */
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+            padding-left: 2rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--primary-light), rgba(2, 132, 199, 0.1));
+            border-radius: 3px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 4rem;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: -33px;
+            top: 0;
+            width: 24px;
+            height: 24px;
+            background: var(--white);
+            border: 4px solid var(--primary);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.1);
+            z-index: 1;
+            transition: var(--transition);
+        }
+
+        .timeline-item:hover .timeline-dot {
+            background: var(--primary);
+            transform: scale(1.2);
+            box-shadow: 0 0 0 6px rgba(2, 132, 199, 0.2);
+        }
+
+        .timeline-content {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(2, 132, 199, 0.05);
+            transition: var(--transition);
+        }
+
+        .timeline-content:hover {
             box-shadow: var(--shadow-md);
+            transform: translateX(10px);
+        }
+
+        .timeline-date {
+            display: inline-block;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--primary);
+            background: var(--secondary-bg);
+            padding: 0.35rem 1rem;
+            border-radius: 9999px;
+            margin-bottom: 1rem;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .timeline-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-company {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .timeline-list {
+            list-style: none;
+        }
+
+        .timeline-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .timeline-list li::before {
+            content: '\f054'; /* FontAwesome chevron-right */
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            top: 4px;
+            font-size: 0.75rem;
+            color: var(--primary-light);
+        }
+
+        /* Education & Publications Cards */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(2, 132, 199, 0.05);
+            transition: var(--transition);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(2, 132, 199, 0.2);
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            background: var(--secondary-bg);
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-subtitle {
+            font-size: 1rem;
+            color: var(--primary-dark);
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .card-desc {
+            color: var(--text-muted);
+            margin-bottom: auto;
+        }
+
+        .card-meta {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(2, 132, 199, 0.1);
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-main);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 0;
+            border-top: 1px solid rgba(2, 132, 199, 0.1);
+            margin-top: 5rem;
+            color: var(--text-muted);
         }
 
         /* Responsive */
         @media (max-width: 768px) {
-            .profile-card {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .hero-subtitle {
+                font-size: 1.25rem;
+            }
+            .hero-content {
                 padding: 2rem;
             }
-            h1 {
-                font-size: 2.25rem;
+            .timeline {
+                padding-left: 1.5rem;
             }
-            .contact-info {
-                gap: 1rem;
+            .timeline-dot {
+                left: -28px;
+                width: 20px;
+                height: 20px;
             }
-            .contact-link {
-                width: 100%;
-                justify-content: center;
+            .timeline-content {
+                padding: 1.5rem;
+            }
+            .grid-2 {
+                grid-template-columns: 1fr;
             }
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <div class="profile-card">
-            <header>
-                <div class="badge">Statistics Indonesia (BPS)</div>
-                <h1>Silvia Arini</h1>
-                <p class="title">Senior Statistician</p>
-            </header>
-
-            <section>
-                <h2>Professional Summary</h2>
-                <p>
-                    Senior Statistician operating within the Methodology Directorate and the Directorate of National Accounts (DTSEN) at Statistics Indonesia (BPS). Dedicated to bridging the gap between traditional survey methodologies and modern computational techniques. Experienced in leveraging Big Data, Large Language Models (LLMs), and digital footprints to enhance economic measurement, modernize social statistics, and drive data-informed policy.
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content glass-card">
+                <h1 class="hero-title">Silvia Arini</h1>
+                <h2 class="hero-subtitle">Senior Statistician & Data Scientist</h2>
+                <p class="hero-desc">
+                    Specializing in methodology development, advanced analytics, complex survey design, Machine Learning (ML), and Artificial Intelligence (AI), Data Integration, economics and socio-economics studies.<br><br>
+                    Dedicated to bridging traditional and non-traditional methodologies with computational techniques to drive data-informed policy and global development.
                 </p>
-            </section>
-
-            <section>
-                <h2>Core Competencies & Technical Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <h3>Statistical Analysis</h3>
-                        <p>Econometric Modeling, Poverty Simulation & Measurement, Asset Ranking.</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3>Programming & Software</h3>
-                        <p>Advanced Stata, Python (Pandas, NumPy).</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3>Data Integration</h3>
-                        <p>Google Places API, Merging Traditional Survey Data with Non-traditional Sources.</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3>AI & Machine Learning</h3>
-                        <p>Large Language Models (e.g., IndoBERT), Analyzing AI's economic implications.</p>
-                    </div>
+                <div class="social-links">
+                    <a href="mailto:silvia.arini@gmail.com" class="social-link">
+                        <i class="fa-solid fa-envelope"></i> Email
+                    </a>
+                    <a href="mailto:arini.silvia@bps.go.id" class="social-link">
+                        <i class="fa-solid fa-building"></i> Work Email
+                    </a>
+                    <a href="https://www.linkedin.com/in/silvia-arini/" target="_blank" class="social-link">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
                 </div>
-            </section>
-
-            <section>
-                <h2>Research & Current Initiatives</h2>
-                <ul class="initiative-list">
-                    <li><span class="highlight">AI & Economic Measurement:</span> Developing research on "Measuring the Implications of Artificial Intelligence on the Economy: Survey Data vs Digital Footprint."</li>
-                    <li><span class="highlight">MeasureDev 2026:</span> Preparing submissions centered around the theme of "Open Science in the Age of AI."</li>
-                    <li><span class="highlight">IAOS YSP 2026:</span> Crafting innovative research papers exploring trending themes in global statistics for the Young Statisticians Prize.</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>Academic & Professional Trajectory</h2>
-                <p>
-                    Deeply invested in the future of survey methodology and social statistics. Currently pursuing doctoral-level academic advancement opportunities in the United Kingdom to further explore the intersection of Big Data and traditional statistical frameworks. Actively engaging with programs like the Australia Awards Scholarship (AAS) to expand leadership capabilities and drive technical innovation within the global statistical community.
-                </p>
-            </section>
-
-            <div class="contact-info">
-                <a href="mailto:your.email@example.com" class="contact-link">
-                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                    Email Me
-                </a>
-                <a href="https://linkedin.com/in/yourprofile" target="_blank" class="contact-link">
-                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                    LinkedIn
-                </a>
-                <a href="https://github.com/yourusername" target="_blank" class="contact-link">
-                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.803 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                    GitHub
-                </a>
             </div>
         </div>
-    </div>
+    </section>
+
+    <!-- Core Competencies & Skills -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Core Competencies & Skills</h2>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-chart-pie"></i> Statistical & Analytical Domains</h3>
+                    <div class="tags-grid">
+                        <span class="tag">Analytics</span>
+                        <span class="tag">Statistical Methods</span>
+                        <span class="tag">Complex Survey Design</span>
+                        <span class="tag">Machine Learning (ML)</span>
+                        <span class="tag">Artificial Intelligence (AI)</span>
+                        <span class="tag">Econometric Modeling</span>
+                        <span class="tag">Forecasting</span>
+                        <span class="tag">Data Integration</span>
+                        <span class="tag">Poverty Simulation & Measurement</span>
+                        <span class="tag">Data Visualization</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-laptop-code"></i> Software & Programming</h3>
+                    <div class="tags-grid">
+                        <span class="tag">STATA</span>
+                        <span class="tag">R</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">SPSS</span>
+                        <span class="tag">SAS</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">GIS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional Experience</h2>
+            </div>
+
+            <div class="timeline">
+                <!-- Role 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">May 2022 – Present</span>
+                        <h3 class="timeline-title">Senior Statistician</h3>
+                        <div class="timeline-company">
+                            <i class="fa-solid fa-landmark"></i> Statistics Indonesia (BPS) - Directorate of Methodology Statistics and Data Science
+                        </div>
+                        <ul class="timeline-list">
+                            <li><strong>Leadership & Planning:</strong> Supervised the methodology team to design, evaluate, and develop statistical methodology for censuses, surveys, and big data projects. Determined optimal sample sizes and collection protocols for complex national surveys.</li>
+                            <li><strong>Advanced Analytics:</strong> Conducted complex survey analysis, improved methodology using ML techniques and AI to enhance business processes.</li>
+                            <li><strong>Data Management:</strong> Integrated various data sources (household, business, administrative, big data) using linkage and matching algorithms.</li>
+                            <li><strong>Capacity Building:</strong> Mentored junior statisticians and provided workshops to regional offices and government institutions.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Sept 2013 – May 2022</span>
+                        <h3 class="timeline-title">Statistician</h3>
+                        <div class="timeline-company">
+                            <i class="fa-solid fa-landmark"></i> Statistics Indonesia (BPS) - Directorate of Methodology Statistics and Data Science
+                        </div>
+                        <ul class="timeline-list">
+                            <li>Handled over 120 economic and household surveys and censuses, including the Economic Census and Post Enumeration Survey.</li>
+                            <li>Developed methodologies to improve practical efficiency, including budget and resources allocation.</li>
+                            <li>Conducted advanced programming to analyze complex sample survey data and big data analysis for policy formulation.</li>
+                            <li>Authored statistical reports and visualizations in collaboration with related stakeholders.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Role 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 – Present</span>
+                        <h3 class="timeline-title">Research Assistant</h3>
+                        <div class="timeline-company">
+                            <i class="fa-solid fa-microscope"></i> Independent Researcher, Indonesia
+                        </div>
+                        <ul class="timeline-list">
+                            <li>Assisted in quantitative research using large-scale household survey and administrative data.</li>
+                            <li>Conducted statistical analysis and complex survey analysis using advanced programming and shared the code in Github.</li>
+                            <li>Supported research design, analysis, and reporting for policy making studies related to poverty, inequality, gender, and labor.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conferences & Publications -->
+    <section id="conferences">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">International Conferences & Publications</h2>
+            </div>
+            
+            <div class="grid-2">
+                <!-- World Bank -->
+                <div class="card">
+                    <h3 class="card-title">World Bank (WB)</h3>
+                    <div class="card-subtitle">Measuring Development Conference 2026</div>
+                    <p class="card-desc">Invited Speaker in Washington, D.C.</p>
+                    <div class="card-meta">
+                        <details>
+                            <summary style="cursor: pointer; color: var(--primary); font-weight: 600;">Read List of Papers</summary>
+                            <div style="margin-top: 1rem; color: var(--text-main); font-weight: 400; line-height: 1.6;">
+                                <strong>Paper:</strong> "Economics of Open Science: A Repository-Based Framework for Measuring the Intelligence Value of AI and Code Flows"
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- IMF -->
+                <div class="card">
+                    <h3 class="card-title">International Monetary Fund (IMF)</h3>
+                    <div class="card-subtitle">12th, 8th, & 6th IMF Statistical Forums</div>
+                    <p class="card-desc">Multiple appearances as an Invited Speaker in Washington, D.C. discussing AI implications on economy, pandemic economics, and sustainable welfare in the digital age.</p>
+                    <div class="card-meta">
+                        <details>
+                            <summary style="cursor: pointer; color: var(--primary); font-weight: 600;">Read List of Papers</summary>
+                            <div style="margin-top: 1rem; color: var(--text-main); font-weight: 400; line-height: 1.6;">
+                                <strong>12th Forum:</strong> "Measuring the Implications of Artificial Intelligence on the Economy: Survey Data vs Digital Footprint"<br><br>
+                                <strong>8th Forum:</strong> "Measuring the Economics of a Pandemic: How People Mobility depict Economics?"<br><br>
+                                <strong>6th Forum:</strong> "Measuring Sustainable Economic Welfare in the Digital Era"
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- UN -->
+                <div class="card">
+                    <h3 class="card-title">United Nations (UN)</h3>
+                    <div class="card-subtitle">UNECE, UN ECWA, & UN ESCAP</div>
+                    <p class="card-desc">Accepted in Group of Experts on National Accounts meeting. Invited Speaker in multiple regional workshops discussing digital assets, AI model repositories, and non-traditional data.</p>
+                    <div class="card-meta">
+                        <details>
+                            <summary style="cursor: pointer; color: var(--primary); font-weight: 600;">Read List of Papers</summary>
+                            <div style="margin-top: 1rem; color: var(--text-main); font-weight: 400; line-height: 1.6;">
+                                <strong>UNECE:</strong> "Measuring the Trade Balance of Digital Assets and Services"<br><br>
+                                <strong>UN ECWA:</strong> "How Covid-19 affects people’s Mobility and Economics"<br><br>
+                                <strong>UN ESCAP:</strong> "Concentrated Index and Hierarchical Cluster Method for Census Block Stratification"
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- ISI -->
+                <div class="card">
+                    <h3 class="card-title">International Statistical Institute (ISI)</h3>
+                    <div class="card-subtitle">IAOS & World Statistics Congresses</div>
+                    <p class="card-desc">Accepted for IAOS 2026 Vilnius Conference and Invited Speaker at 63rd ISI World Statistics Congress 2021.</p>
+                    <div class="card-meta">
+                        <details>
+                            <summary style="cursor: pointer; color: var(--primary); font-weight: 600;">Read List of Papers</summary>
+                            <div style="margin-top: 1rem; color: var(--text-main); font-weight: 400; line-height: 1.6;">
+                                <strong>IAOS 2026:</strong> "Rethinking Response Burden through Adaptive Survey Logistics"<br><br>
+                                <strong>IAOS 2026:</strong> "From Code Commits to Trade Flows: Using Open-Source Repositories to Measure the AI Economy"<br><br>
+                                <strong>63rd ISI:</strong> "Measuring the Economics Activity During Covid-19 Pandemic"<br><br>
+                                <strong>62nd ISI:</strong> "Search Engine as Big Data Source: An Approach for Measuring Sustainable Economic Welfare in Digital Age"
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Background -->
+    <section id="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Academic Background</h2>
+            </div>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3 class="card-title">Master of Analytics (First Class Honour)</h3>
+                    <div class="card-subtitle">Auckland University of Technology (AUT)</div>
+                    <p class="card-desc">Auckland, New Zealand | Feb 2020 - July 2021</p>
+                    <div class="card-meta">
+                        Manaaki New Zealand Scholarship.<br>
+                        <strong>Thesis:</strong> "An Analysis of Non-Revenue Water"
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-university"></i></div>
+                    <h3 class="card-title">Bachelor of Applied Science (First Division)</h3>
+                    <div class="card-subtitle">Institute of Statistics</div>
+                    <p class="card-desc">Jakarta, Indonesia | Oct 2008 - Oct 2012</p>
+                    <div class="card-meta">
+                        Top 3 best graduates. Statistics Indonesia Scholarship.<br>
+                        <strong>Thesis:</strong> "Updating of Sampling Frame and Calculating Sampling Weight Application"
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Silvia Arini. All rights reserved.</p>
+        </div>
+    </footer>
 
 </body>
 </html>
