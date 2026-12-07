@@ -1,0 +1,247 @@
+1 
+ C U R R I C U L U M  V I T AE  
+Silvia Arini  Email : silvia.arini@gmail.com  
+(Female)    arini.silvia@bps.go.id  
+Jl. Gading V/728 Jakarta, Indonesia  Phone : +62-89636409406  
+13340  Linkedin  : www.linkedin.com/in/silvia -arini/  
+PROFILE  
+A Senior Statistician with ov er 11  years of experience in  National Statistics Office  (NSO) , 
+specializing in the development and improvement of methodology . Proficient in analytics, complex 
+survey design, statistical methods, machine learning (ML),  Artificial Intelligence (AI) and utilizing 
+various software tools such as STATA, R, Python , SAS  and SPSS . Known for collaborative team 
+performance, innovative problem -solving, and a strong commitment to advancing  Statistics 
+Indonesia  as well as contributing to  Indonesian and international development . She actively 
+conducts research at both the national and int ernational levels such as presented in  the 
+International Monetary Fund (IMF), the World Bank (WB), the United Nation (UN), the 
+International Statistical Institute (ISI).  Research area related to statistical methodology, big data, 
+Machine Learning, Artifici al Intelligence , data integration , economics, socio -economics, gender 
+equality, and poverty.  
+ACADEMIC BACKGROUND  
+M. Analytics (First Class Honour)  in Analytics, Auckland University of Technology (AUT), 
+Auckland, New Zealand, Feb 2020 - July 2021. Manaaki New Zealand Scholarship . 
+Thesis: “An Analysis of Non -Revenue Water”  
+B.AS  (First Division, Top 3 best graduates)  in Computation Statistics, Institute of Statistics, 
+Jakarta, Indonesia, Oct 2008 - Oct 2012 . Statistics Indonesia Scholarship.  
+Thesis: “Updatin g of Sampling Frame and Calculating Sampling Weight Application”.  
+JOB EXPERIENC E 
+Statistics Indonesia  (BPS) ,  HQ Office, Jakarta , Indonesia   Sept 2013 - Present  
+ Senior Statistician on Directorate of Methodology Statistics and Data Science  
+(May 2022  – Present ) 
+Has managed economic  and household surveys /censuses/research , administrative data  and 
+big data analytics include planning, data collection,  analysis, and reporting.  
+ Leadership : Supervised the methodology team with authority to design, evaluate, develop 
+statistical methodology and estimating the result for censuses, surveys, and big data 
+projects in Statistics Indonesia and in other government institution, as well as contributed 
+to task allocation for team members.  
+ Planning: Determined a nd evaluated optimal sample sizes, sampling allocation, statistical 
+methods, designed questionnaire and data collection protocols for complex national 
+surveys and censuses, which directly improved practical efficiency, surveys/censuses 
+budget, and resource  allocation (enumerator, time allocation, etc.) in various constraints 
+(e.g., remote areas, disaster response, budget constraint, respondent burden).  
+ Data management:  Conducted data pre -processing, established rule validation for data 
+collection applicatio n, conducted integrated various data sources (household, business, 
+data administrative and big data) using linkage and matching algorithm and manual 
+matching.  
+ Advanced Analytics: Calculate sampling weight, conducting complex survey analysis, 
+developed and improved methodology using statistical methods, Machine Learning (ML) 
+techniques, and Artificial Intelligence (AI) by implementing advanced programming to 
+enhance current business processes and contribute to the development of innovation in 
+methodology.  
+ Coordination:  Conduct discussion between technical statistics teams and external 
+stakeholders (internal organization, independent ministries, government agencies, 
+2 
+ international institutions) including discuss business process, scope, objective, specify 
+needs  and questionnaire development as well as communicating statistical findings.  
+ Capacity Building:  Mentor junior statisticians, providing guidance on statistical methods 
+and data analysis, and provided training/workshops to regional statistics offices an d other 
+government institutions on data collection and sectoral statistics.  
+ Reporting and Dissemination : Conducted literature review from articles, journal, 
+publication, and National/International standard. W rote articles, publications, statistical 
+reports, presentation, visualizations in collaboration with the related organization (BPS, 
+independent ministry, other institutions, and international institutions) that effectively 
+communicate complex statistical concepts in a clear and understandable manner  
+ Statistician on Directorate of Methodology Statistics and Data Science  
+(Sept 2013 – May 2022)  
+Has handled over 120  economic and household surveys  and censuses, including  Economic 
+Census  and Post Enumeration Survey . 
+ Developed methodology  includes determining sample sizes, sampling allocation, 
+statistical methods, and providing methodology innovation which improves practical 
+efficiency  include budget and resources allocation . 
+ Conduct advanced programming to analyze complex sample survey da ta and conduct big 
+data analysis and the result used for publication and formulating the right policies.  
+ Conducted literature review from articles, journal, publication, and National/International 
+standard  
+ Wrote statistical reports, presentation in collaboration with the related stakeholder  which 
+communicate the result in interesting explanation and visualization.  
+ Provide assistance for regional statistics office in term of conducting surveys/census . 
+ Provid ed assistance for other government institutions regarding survey, analysis  and 
+dissemination which improves statistics compilation for government institutions.  
+Research Assistant – Asakreativita, Indonesia (2022 – Present)  
+ Assisted in quantitative research using large -scale household survey and administrative 
+data 
+ Conducted statistical analysis  and complex survey analysis using advanced programming 
+and shared the code in Github.  
+ Performed statistical analysis and documentation  
+ Supported research design, analysis, and reporting for policy making studies  related to 
+poverty, inequality, gender, labor and other social and economic studies.  
+ 
+INTERNATIONAL CONFERENC E EXPERIENCE AND PUBLICATIONS  
+World Bank s (WB) 
+ Invited Speaker  in “Measuring Development Conference 2026 ” organized and funded by 
+the World Bank  (WB), Washington, D.C  (April 29, 2026 ). 
+Paper: “ Economics of Open Science: A Repository -Based Framework for Measuring the 
+Intelligence Value of AI and Code Flows ”, (with R.A.A. Putra)  
+International Monetary Fund (IMF)  
+ Invited Speaker  in “12th IMF Statistical Forum: Measuring the Implications of AI on the 
+Economy” organized and funded by the International Monetary Fund (IMF) , Washington, 
+D.C (November 20 -21, 2024 ). 
+Paper: “Measuring the Implications of Artificial Intelligence on the Economy: Survey Data 
+vs Digital Footprint - The Impact of AI Adoption on Firm’s”, (with R.A.A. Putra) 
+https://www.imf.org/ -/media/Files/News/Seminars/2024/12th -statistical -
+forum/p3sessionvnov21silvia -arinimeasuring -the-implications -of-ai-on-the-
+economy -survey -data-vs-digital -fo.ashx  
+3 
+  Invited Speaker  in “The Eight  International Monetary Fund Statistical Forum on Measuring 
+the Economics of a Pandemic ” organized and funded by the International Monetary Fund 
+(IMF) (November 17-19, 2020). 
+Paper: “Measuring the Economics of a Pandemic: How People Mobility depict Economics? 
+An Evidence of People's Mobility Data towards Economic Activities”, (with R.A.A. 
+Putra) https://www.imf.org/ -/media/Files/Conferences/2020/8th -stats -forum/paper -
+rendra -putra -and-silvia -arini.ashx  
+ Invited Speaker  in “The Sixth IMF Statistical Forum: Measuring Economic Welfare in the 
+Digital Age: What and How? ” – Indonesia Sustainable Welfare Index (ISWI), Washington, D.C 
+(November 19 -20, 2018).  
+Paper: “Measuring Sustainable Economic Welfare in the Digital Era”, (with R.A.A. Putra) 
+https://www.imf.org/ -/media/Files/Conferences/2018/6th -stats -forum/session -2rendra -
+apindonesia -sustainable -welfare -index -iswi-measuring -sustainable -economic -
+welfare -at.ashx  
+United Nations (UN)  
+ Accepted in Group of Experts on National Accounts meeting  by United Nation Economic 
+Commission for Europe  (UNECE)  
+Paper: “Measuring the Trade Balance of Digital Assets and Services: A Valuation 
+Framework Based on Code and AI Model Repositories” , (with R.A.A. Putra)  
+ Invited Speaker  in Regional Workshop on the Exchange of Experiences on the Collection 
+and Dissemination of Road and Railway Transport Statistics  organized by the United Nations 
+Economic and Social Commission for Western Asia ( UN ECWA ), funded by UN ECWA 
+(December 8 -10, 2020). 
+Paper: “How Covid -19 affects people’s Mobility and Economics: An Approach of Combining 
+Traditional and Non -traditional Data for Measuring Economic  Activity”, (with R.A.A. 
+Putra)  
+ Invited Speaker  in the 2018 Asia Pacific Economic Statistics Week: Closing the Gaps in 
+Economic Statistics for Sustainable Development  organized by the United Nations Economic 
+and Social Commission for Asia and the Pacific (UN ESCAP) in cooperation with the Asian 
+Development Bank (ADB ), the United Nations Statistics Division (UNSD) , and the World 
+Bank (WB ), funded by UN ESCAP, in Bangkok, Thailand (May, 2018)  
+Paper: “Concentrated Index and Hierarchical Cluster Method for Census Block Stratification: 
+A Case Study in Small -Medium Industries and Food -Beverages Providers in Formal 
+and Informal Sectors Survey”, (with H. Chotimah & I.I. El Milla)  
+Internatio nal Stati stical Institute (ISI)  
+ Accepted  in IAOS 2026 Vilnius Conference  (Upcoming - Mei, 2026 ) 
+Paper:  “Rethinking Response Burden through Adaptive Survey Logistics: Analysis of 
+Cultural Timing and Respondent Characteristics in Indonesia ” 
+“From Code Commits to Trade Flows: Using Open -Source Repositories to Measure 
+the Artificial Intelligence (AI) and Digital Services Economy”, (with R.A.A. Putra)  
+ Invited Speaker  in 63rd ISI World Statistics Congress 2021  (July, 2021)  
+Paper: “Measuring the Economics Activity During Covid -19 Pandemic: An Evidence of 
+People's Mobility Data towards Economic Activities”, (with R.A.A. Putra)  
+ Accepted  in 62nd ISI World Statistics Congress , Kuala Lumpur, Malaysia (Aug, 2019)  
+Paper: “Search Engine as Big Data Source: An Approach for Measuring Sustainable 
+Economic Welfare in Digital Age” , (with R.A.A. Putra ) 
+TEACHING EXPERIENCE  
+ Instructor on Census and Survey Methodology Capacity Building for household and 
+business survey  
+ National Instructor Training for Economic Surveys ( Tourism Survey, Finance Survey, 
+Price Survey, Restaurant Survey, Trade Surveys, etc)  
+ National Instructor Training for Household Surveys (Cost of Living Survey , etc) 
+4 
+  National Instructor Training for Census (Large and Small Medium Enterprises Listing; 
+Economic Census 2016 , etc) 
+ Instructor for  the training Surveys Methodology for government institutions  (The National 
+Agency of Drug and Food Control)  
+SKILLS 
+ Analytics, Statistical Methods, Survey design, Machine Learning,  AI, Modelling, Forecasting, 
+Data cleaning, Data Visualization, Reporting  
+ Statistical software STATA  (Advaced), R (Advaced), Phyton  (Advaced) , SPSS (Advaced) , 
+SAS (Certified )) 
+ Programming and database (SQL  (Advaced) , GIS (Intermediate )) 
+Language: Bahasa Indones ia (Native), English (Advaced)  
+ACHIEVEMENTS / HONORS / AWARDS  
+ Inspirational employees  in Directorate Methodology Census and Survey 2021; 2023  
+ The 1st  winner  Ministry of Finance Data Science Competition 2021 using R . 
+ The 1st  winner of AUT New Zealand Scholarship Top Postgrad uate Academic 
+Achievement Award 2020  
+PUBLISHED AND UNP UBLISHED ARTICLES/  BOOKS/ PAPERS/ TH ESIS 
+ “Predicting Non -Tax Revenue” in “Formulation to Make Sound to Your Data”, Published by 
+Ministry of Finance in 2022  
+ Multiple published papers presented at the WB, the IMF, the UN, and  ISI on the use of Big 
+Data, non-traditional data sources  and traditional data sources  for official statistics  
+ Statistics Indonesia Publications including censuses and surveys publications , methodology 
+and result section, Published by Statistics Indonesia (2014 -Present)  
+ “Restaurant Statistics”, “Accommodation Statistics” , methodology , 
+Published by Statistics Indonesia . (An nual book; 6  articles)  2015 -2025  
+ “E-commerce Statistics ”, methodology and result section, Published by 
+Statistics Indonesia . (Annual book; 3 articles).  2022 -2025  
+ “Government Financial Statistics”, methodology and result section, 
+Published by Statistics Indonesia . (Annual book; 7 articles)  2016 -2025  
+ “Financial I nstitution and Foreign Exchange Statistics”, Methodology 
+section, Published by Statistics Indonesia  (Annual book; 4  articles)  2022 -2025  
+ “Tourism Statistics ”, methodology section, published by Tourism Ministry 
+in collaboration  with Statistics Indonesia.  (Annual book; 7 articles)  2016 -2025 
+ “Quarterly Business Statistics”, Methodology section, Published by 
+Statistics Indonesia  (Annual book; 4 articles)  2022 -2025  
+ “Trade Statistics”, methodology section, Published by Statistics Indonesia  
+(Annual book; 6 articles)  2018 -2025  
+ “Trade Distribution Patterns Statistics ”, Methodology section, Published 
+by Statistics Indonesia  (Annual book; 4  articles)  2022 -2025  
+ “Warehousing, Expedition and Courier Statistics ”, Methodology section, 
+Published by  Statistics Indonesia   (Annual book; 2  articles)  2024 -2025  
+ “Producer Price Statistics ”, Methodology section, Published by Statistics 
+Indonesia   (Annual book; 2  articles)  2024 -2025  
+ “Commodity Specific Statistics ”, Methodology section, Published by 
+Statistics Indonesia   (Annual book; 2  articles)  2024 -2025  
+ “Business Characteristics Survey”, Methodology and result section, 
+Published by Statistics Indonesia  (Annual book; 4 articles).  2021 -2024  
+ “Perceived Respondent Burden  on Household Survey ”, Publis hed by 
+Statistics Indonesia . 2024  
+5 
+  “Study of Enumeration Area for Labor Force Survey”, Published by 
+Statistics Indonesia  2023  
+ “Post Enumeration Survey for Agriculture  Census 20 23”, Published by 
+Statistics Indonesia  2023  
+ “Farmer’s Exchange Rate”. Methodology section, Published by Statistics 
+Indonesia  (Annual book; 2 articles)  2018;2023  
+ “Wholesales Index”, methodology section,  Published by Statistics 
+Indonesia  2017;2024  
+ “Study of Enumeration Area for Labor Force Survey” , Published by 
+Statistics Indonesia  2023  
+ “Study of National Rice Consumption and Reserves”, Methodology and 
+result section, Published by Statistics Indonesia  (2 articles).  2015;2022  
+ “Methodology  Census and Survey Report Books ”, (with methodology 
+team), Published by Statistics Indonesia . (Annual book; 7 articles)  2014 -2025  
+ “Impact of COVID -19”, methodology section, Published by Statistics 
+Indonesia  2021  
+ “Executive Summary of Establishments Data Collection Economic 
+Census 2016 -Continued Indonesia”, methodology section, Published by 
+Statistics Indonesia  2019  
+ “Result of Establishment Listing 2016”, methodology section, Published 
+by Statistics Indonesia  2017  
+ “Study of Post Enumeration Survey for Economic Census 2016”, 
+Published by Statistics Indonesia  2016  
+ Other publications,  including training module s and report books, co -
+written and published by Statistics Indonesia in limited use  2014 -
+Present  
+ 
+CERTIFICATED TRAINING / SHORT COURSE  
+ Government Analytics , the World Bank  
+ AI and Digital Transformation in Government , University of Oxford  April, 2026  
+Nov, 2025  
+ Survey Methodology, Australian Bureau of Statistics (ABS)  Oct 2024 , Jun 2025  
+ Machine Learning for Official Statistics and the SDGs, UNSIAP  Nov 2023 -Jan 2024  
+ Economic Wide Survey , Australian Bureau of Statistics (ABS)  Nov 2022  
+ Machine Learning with TensorFlow, Jakarta, Indonesia  May 2022  -Jun 0222 
+ Data Scientist ( R programming ) Academy,  Jakarta, Indonesia Mar 2022  - Apr 2022 
+ SAS Graduate joint certificate program in Advanced Analytics  Feb 2020 - Juli2021  
+ Demographic and Health Surveys Methodology , USAID), Indonesia  Nov 2018 - Dec 2018  
+ Small Area Estimation  2017  
+ Training Business Survey Methodology, Perak, Malaysia  Oct 2016  
+ 
